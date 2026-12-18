@@ -848,7 +848,7 @@ body.light-mode .bg-art {
     flex: none;
     width: 18px;
     height: 18px;
-    filter: var(--icon-filter);
+    --icon-filter: none;
     opacity: 0.85;
 }
 
